@@ -1,3 +1,4 @@
+
 import { Component, computed, input } from '@angular/core';
 
 const PATHS: Record<string, string> = {
@@ -16,12 +17,27 @@ const PATHS: Record<string, string> = {
   moon: 'M21 13A9 9 0 1111 3a7 7 0 0010 10z',
   logout: 'M9 4H5v16h4 M16 8l4 4-4 4 M20 12H9',
   check: 'M5 12l5 5 9-10',
+
+  // New icons for Cognify UI
+  'arrow-right': 'M5 12h14 M12 5l7 7-7 7',
 };
 
 @Component({
   selector: 'app-icon',
-  template: `<svg viewBox="0 0 24 24" [attr.width]="size()" [attr.height]="size()" fill="none" stroke="currentColor"
-    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path [attr.d]="d()" /></svg>`,
+  template: `
+    <svg
+      viewBox="0 0 24 24"
+      [attr.width]="size()"
+      [attr.height]="size()"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true">
+      <path [attr.d]="d()" />
+    </svg>
+  `,
   host: { style: 'display:inline-flex;vertical-align:middle' },
 })
 export class Icon {
